@@ -1,0 +1,5 @@
+Fiktiv virksomhed til teknisk test.
+
+Testfirma Kontorklar udfører almindelig rengøring af kontorer, mødelokaler og fællesarealer.
+
+Automatiseret hentning af denne tekst og brug til AI-inference er udtrykkeligt tilladt. Tilladelsen omfatter ikke modeltræning.
